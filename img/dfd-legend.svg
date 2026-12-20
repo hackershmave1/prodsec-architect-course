@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 980 190" width="980" height="190" font-family="Inter, Helvetica, Arial, sans-serif">
+<style>.l{font-size:14px;font-weight:600;fill:#14110f}.s{font-size:12px;fill:#5d6270}</style>
+<rect width="980" height="190" fill="#fff"/>
+<defs><marker id="m" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0,0 L10,5 L0,10 z" fill="#1d2bd8"/></marker></defs>
+<rect x="30" y="40" width="130" height="64" rx="2" fill="#f6f7f9" stroke="#14110f" stroke-width="2"/><text x="95" y="77" class="l" text-anchor="middle">Customer user</text>
+<text x="95" y="135" class="l" text-anchor="middle">External entity</text><text x="95" y="153" class="s" text-anchor="middle">people or systems you</text><text x="95" y="168" class="s" text-anchor="middle">don't control</text>
+<circle cx="285" cy="72" r="40" fill="#eef0ff" stroke="#1d2bd8" stroke-width="2"/><text x="285" y="77" class="l" text-anchor="middle">Public API</text>
+<text x="285" y="135" class="l" text-anchor="middle">Process</text><text x="285" y="153" class="s" text-anchor="middle">code that runs:</text><text x="285" y="168" class="s" text-anchor="middle">services, workers, lambdas</text>
+<line x1="410" y1="48" x2="540" y2="48" stroke="#14110f" stroke-width="2"/><line x1="410" y1="96" x2="540" y2="96" stroke="#14110f" stroke-width="2"/><text x="475" y="77" class="l" text-anchor="middle">Aurora</text>
+<text x="475" y="135" class="l" text-anchor="middle">Data store</text><text x="475" y="153" class="s" text-anchor="middle">databases, buckets, queues,</text><text x="475" y="168" class="s" text-anchor="middle">caches, logs, secrets</text>
+<path d="M600,72 L730,72" stroke="#1d2bd8" stroke-width="2.5" marker-end="url(#m)"/><text x="665" y="60" class="s" text-anchor="middle">HTTPS · JWT</text>
+<text x="665" y="135" class="l" text-anchor="middle">Data flow</text><text x="665" y="153" class="s" text-anchor="middle">label protocol and what</text><text x="665" y="168" class="s" text-anchor="middle">data moves</text>
+<path d="M800,30 C850,60 840,95 900,118" fill="none" stroke="#dc2626" stroke-width="2.5" stroke-dasharray="7 6"/><text x="880" y="62" class="s" fill="#dc2626" style="fill:#dc2626">trust</text><text x="880" y="76" class="s" style="fill:#dc2626">changes</text>
+<text x="860" y="135" class="l" text-anchor="middle">Trust boundary</text><text x="860" y="153" class="s" text-anchor="middle">where privilege or</text><text x="860" y="168" class="s" text-anchor="middle">ownership changes</text>
+</svg>
